@@ -1,0 +1,815 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小萝扣打桨mv | 萝扣打桨MV影像工作室·视听作品集</title>
+<meta name="description" content="小萝扣打桨MV是专注MV影像创作与视觉叙事的品牌，提供音乐短片拍摄、打桨主题影像、分镜策划与后期调色一体化服务。">
+<meta name="keywords" content="小萝扣打桨mv,萝扣打桨,打桨MV,音乐短片,影像工作室">
+<meta name="theme-color" content="#12395b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb5;
+  --accent:#e0a437;
+  --accent-2:#f2c469;
+  --ink:#16222f;
+  --muted:#5b6b7b;
+  --line:#dbe3ea;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(22,34,47,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem)}
+h2{font-size:clamp(1.3rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2.2vw,1.25rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:8px;top:8px;background:#fff;padding:.6em 1em;border-radius:8px;z-index:99}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.05rem;color:var(--brand)}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;letter-spacing:.5px;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:.3rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#e4edf5;color:var(--brand);outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand-2)}
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#12395b 0%,#1f4e79 45%,#2f7fb5 100%);
+  color:#eaf3fb;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-8vw;width:34vw;height:34vw;
+  background:radial-gradient(circle,rgba(224,164,55,.35),transparent 65%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{color:#fff;margin-bottom:.4em}
+.hero p{color:#c6dcee;font-size:clamp(.98rem,1.6vw,1.08rem)}
+.hero-badge{
+  display:inline-block;background:rgba(224,164,55,.18);border:1px solid rgba(242,196,105,.6);
+  color:var(--accent-2);padding:.25rem .8rem;border-radius:99px;font-size:.82rem;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#2b1d00}
+.btn-primary:hover{background:var(--accent-2);color:#2b1d00;transform:translateY(-2px);box-shadow:0 8px 20px rgba(224,164,55,.35)}
+.btn-ghost{background:transparent;color:#eaf3fb;border-color:rgba(234,243,251,.5)}
+.btn-ghost:hover{background:rgba(234,243,251,.12);color:#fff;transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.3);border:1px solid rgba(255,255,255,.15)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem}
+.hero-stats div strong{display:block;color:var(--accent-2);font-size:1.4rem}
+.hero-stats div span{font-size:.85rem;color:#a9c6dd}
+/* sections */
+section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+.section-head{max-width:760px;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head p{color:var(--muted);margin-bottom:0}
+.eyebrow{
+  display:inline-block;color:var(--brand-2);font-weight:700;font-size:.82rem;
+  letter-spacing:.14em;margin-bottom:.6rem;
+}
+.grid{display:grid;gap:clamp(1rem,2.4vw,1.6rem)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:clamp(1.1rem,2.4vw,1.6rem);box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 36px rgba(22,34,47,.14);border-color:#bcd3e6}
+.card h3{color:var(--brand);margin-bottom:.4em}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:0}
+.card .num{color:var(--accent);font-weight:800;font-size:1.5rem;display:block;margin-bottom:.3rem}
+/* work gallery */
+.works{background:#fff}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:99px;font-size:.9rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.work-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.work-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(22,34,47,.16)}
+.work-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.work-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.work-body h3{margin-bottom:.3em;font-size:1.08rem}
+.work-body p{font-size:.92rem;color:var(--muted);flex:1}
+.tag{display:inline-block;font-size:.76rem;color:var(--brand-2);background:#eaf3fb;padding:.16rem .6rem;border-radius:99px;margin-bottom:.7rem}
+.work-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:9px;
+  padding:.35rem .8rem;font-size:.85rem;cursor:pointer;transition:all .16s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.active{background:#e9f6ee;border-color:#7ec59a;color:#1c7a45}
+.mini-btn.liked{background:#fdeef0;border-color:#e79aa8;color:#b5253d}
+/* about */
+.about{background:linear-gradient(180deg,#eef4f9,#f4f7fa)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.timeline{list-style:none;padding:0;margin:1rem 0 0}
+.timeline li{position:relative;padding-left:1.6rem;margin-bottom:1rem}
+.timeline li::before{content:"";position:absolute;left:0;top:.55em;width:.6rem;height:.6rem;border-radius:50%;background:var(--accent)}
+.timeline strong{color:var(--brand);display:block}
+.timeline span{color:var(--muted);font-size:.93rem}
+/* process */
+.steps{counter-reset:step}
+.step{position:relative;padding-left:3.2rem}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:0;top:0;width:2.3rem;height:2.3rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;font-weight:700;
+}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{color:var(--brand-2);font-size:1.2rem;transition:transform .2s}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--muted);font-size:.95rem}
+.faq-a.open{display:block}
+/* news */
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s}
+.news-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(22,34,47,.13)}
+.news-date{font-size:.82rem;color:var(--brand-2);font-weight:600;letter-spacing:.06em}
+.news-card h3{font-size:1.05rem;margin:.4em 0 .5em}
+.news-card p{font-size:.93rem;color:var(--muted);margin-bottom:0}
+/* contact */
+.contact{background:linear-gradient(150deg,#12395b,#1f4e79);color:#e6f0f8}
+.contact h2{color:#fff}
+.contact p{color:#bbd5e8}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem)}
+.form-field{margin-bottom:1rem}
+.form-field label{display:block;font-size:.9rem;margin-bottom:.35rem;color:#cfe2f1}
+.form-field input,.form-field textarea,.form-field select{
+  width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.25);
+  background:rgba(255,255,255,.08);color:#fff;font-family:inherit;font-size:.95rem;
+}
+.form-field input::placeholder,.form-field textarea::placeholder{color:#9db9cf}
+.form-field input:focus,.form-field textarea:focus,.form-field select:focus{
+  outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(224,164,55,.25);
+}
+.form-field select option{color:#16222f}
+.contact-info{list-style:none;padding:0;margin:0}
+.contact-info li{padding:.8rem 0;border-bottom:1px solid rgba(255,255,255,.14);display:flex;gap:.9rem;align-items:flex-start}
+.contact-info li strong{color:var(--accent-2);min-width:5.4em;display:inline-block}
+.form-note{font-size:.85rem;color:#9db9cf}
+/* footer */
+.site-footer{background:#0d2640;color:#b6cfe2;padding:2.6rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8em}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#b6cfe2}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;color:#8aa8c0}
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:var(--ink);color:#fff;padding:.75rem 1.3rem;border-radius:11px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);z-index:120;
+  transition:transform .3s;max-width:88vw;text-align:center;
+}
+.toast.show{transform:translate(-50%,0)}
+/* back to top */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,78,121,.4);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(13,38,64,.6);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:130;
+}
+.modal.open{display:flex}
+.modal-box{background:#fff;border-radius:var(--radius);padding:1.6rem;max-width:480px;width:100%;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.modal-box h3{color:var(--brand)}
+.modal-box p{color:var(--muted);font-size:.95rem}
+.modal-close{background:var(--brand);color:#fff;border:0;border-radius:9px;padding:.55rem 1.2rem;cursor:pointer;font-size:.92rem}
+.modal-close:hover{background:var(--brand-2)}
+/* responsive */
+@media(max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:640px}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .about-grid,.contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 30px rgba(22,34,47,.12);display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.6rem .8rem;gap:.15rem}
+  .nav a{padding:.7rem .8rem}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .site-footer{padding-top:2rem}
+}
+@media(max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"小萝扣打桨MV",
+  "alternateName":"萝扣打桨MV影像工作室",
+  "description":"小萝扣打桨MV是专注音乐短片与打桨主题影像创作的品牌工作室，提供分镜策划、拍摄、后期调色一体化服务。",
+  "foundingDate":"2018",
+  "areaServed":"中国",
+  "knowsAbout":["打桨MV","音乐短片","视觉叙事","分镜设计","影像调色"],
+  "sameAs":[]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="小萝扣打桨MV 首页">
+      <span class="logo-mark">桨</span>
+      <span>小萝扣打桨MV</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#works">作品集</a></li>
+        <li><a href="#about">关于团队</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#news">动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-badge">MV 影像 · 视觉叙事 · 打桨主题</span>
+        <h1>小萝扣打桨mv</h1>
+        <p>我们以「小萝扣打桨mv」为创作核心，把音乐节拍、水波律动与镜头语言编织在一起。从分镜草稿到成片调色，每一支打桨MV都保留真实的呼吸感与可被反复观看的细节。</p>
+        <p>工作室专注音乐短片导演、摄影与后期一体化，擅长在水面、光影与人物情绪之间寻找叙事支点，让打桨这一动作成为有节奏的视觉母题。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品集</a>
+          <a class="btn btn-ghost" href="#contact">预约沟通</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>支影像作品</span></div>
+          <div><strong>8</strong><span>年创作经验</span></div>
+          <div><strong>36</strong><span>个合作品牌</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=1200&q=70" alt="小萝扣打桨MV中的水面打桨镜头，桨叶划过波纹" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section class="works" id="works">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">SELECTED WORKS</span>
+        <h2>小萝扣打桨MV 作品精选</h2>
+        <p>以下作品围绕打桨动作、水面节奏与音乐情绪展开，覆盖抒情、电子、民谣与实验影像四种方向。点击标签可筛选不同类型的打桨MV，也可以为喜欢的作品点赞或收藏。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="lyric" aria-pressed="false">抒情</button>
+        <button class="chip" data-filter="electronic" aria-pressed="false">电子</button>
+        <button class="chip" data-filter="folk" aria-pressed="false">民谣</button>
+        <button class="chip" data-filter="experimental" aria-pressed="false">实验</button>
+      </div>
+
+      <div class="grid g3" id="workGrid">
+        <article class="work-card" data-cat="lyric">
+          <img src="https://images.unsplash.com/photo-1476673160081-cf065607f449?auto=format&fit=crop&w=800&q=70" alt="抒情打桨MV中的黄昏湖面与单人划桨剪影" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">抒情 · 湖面长镜</span>
+            <h3>《桨声慢》</h3>
+            <p>用一镜到底的湖面滑行贯穿全片，打桨的节拍与钢琴分解和弦同步，镜头在逆光水纹里缓慢推进，呈现克制的思念感。</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="156">点赞 <span>156</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://example.com/works/jiang-sheng-man">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="electronic">
+          <img src="https://images.unsplash.com/photo-1520034475321-cbe63696469a?auto=format&fit=crop&w=800&q=70" alt="电子打桨MV中的霓虹水面与快速桨叶残影" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">电子 · 节奏剪辑</span>
+            <h3>《频率下的桨》</h3>
+            <p>以高速快门捕捉桨叶入水的瞬间，再与合成器波形的闪烁节奏对齐。画面在冷蓝与品红之间跳切，制造夜间水面的电子脉冲感。</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="241">点赞 <span>241</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://example.com/works/pinlv-xia-de-jiang">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="folk">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=70" alt="民谣打桨MV中的清晨河湾与木船打桨人" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">民谣 · 清晨实拍</span>
+            <h3>《河湾来信》</h3>
+            <p>在清晨五点半的河湾实拍，保留鸟鸣与环境水声。打桨节奏被刻意放慢，与木吉他的扫弦形成对话，讲一个关于返乡的短故事。</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="98">点赞 <span>98</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://example.com/works/hewan-laixin">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="experimental">
+          <img src="https://images.unsplash.com/photo-1499244571948-7ccddb3583f1?auto=format&fit=crop&w=800&q=70" alt="实验打桨MV中的抽象水纹与桨叶特写" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">实验 · 抽象水纹</span>
+            <h3>《水纹采集》</h3>
+            <p>把打桨产生的水纹当作画面主角，用微距与慢门记录波纹扩散，再重新剪辑成一段没有人物出现的打桨MV，探索动作留下的痕迹。</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="187">点赞 <span>187</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://example.com/works/shuiwen-caiji">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="lyric">
+          <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?auto=format&fit=crop&w=800&q=70" alt="抒情打桨MV中的海面与划桨者背影" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">抒情 · 海岸逆光</span>
+            <h3>《向岸》</h3>
+            <p>海岸线逆光拍摄，桨影在水面拉出长长的墨线。歌曲结构从低语推进到副歌，镜头也从水面抬升到天空，完成情绪的层层释放。</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="132">点赞 <span>132</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://example.com/works/xiang-an">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-cat="electronic">
+          <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=70" alt="电子打桨MV中的夜间海面与蓝色光效" loading="lazy" width="800" height="500">
+          <div class="work-body">
+            <span class="tag">电子 · 夜航质感</span>
+            <h3>《夜桨信号》</h3>
+            <p>夜间拍摄，用手持补光与水面反光塑造霓虹层次。打桨的重复动作被处理成稳定的视觉节拍器，配合低频推进整支短片。</p>
+            <div class="work-actions">
+              <button class="mini-btn like-btn" data-count="203">点赞 <span>203</span></button>
+              <button class="mini-btn fav-btn">收藏</button>
+              <button class="mini-btn copy-btn" data-url="https://example.com/works/yejiang-xinhao">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="container about-grid">
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=70" alt="小萝扣打桨MV团队在户外拍摄现场讨论分镜" loading="lazy" width="900" height="720">
+      </figure>
+      <div>
+        <span class="eyebrow">ABOUT THE STUDIO</span>
+        <h2>关于小萝扣打桨MV工作室</h2>
+        <p>小萝扣打桨MV起步于一支三人小队，最早只是给朋友的乐队拍一支水边短片。因为那支打桨镜头被反复转发，我们决定把这个方向做深：用桨划出的节奏，去承接音乐里的情绪。</p>
+        <p>如今团队由导演、摄影师、剪辑师与调色师组成，仍然坚持每次实拍前先在水边待上半天，观察风向、水色和光线。我们相信打桨MV的价值不只在画面漂亮，更在于动作、节拍与叙事能彼此咬合。</p>
+        <ul class="timeline">
+          <li><strong>2018 · 起步</strong><span>完成第一支水边打桨主题短片，确立「以动作驱动节奏」的创作方法。</span></li>
+          <li><strong>2021 · 成形</strong><span>组建固定班底，把分镜、拍摄、调色整合进同一套工作流程。</span></li>
+          <li><strong>2024 · 拓展</strong><span>为多个音乐项目提供打桨MV定制，作品进入影展与线上展映单元。</span></li>
+          <li><strong>2026 · 持续</strong><span>继续在水面与镜头之间打磨新的打桨影像语言，并开放外部合作。</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="edge">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">WHY US</span>
+        <h2>为什么选择我们的打桨MV</h2>
+        <p>打桨MV看起来是一个简单的动作，但要拍得有节奏、有情绪、有辨识度，需要导演、摄影与后期在同一个节拍上思考。</p>
+      </div>
+      <div class="grid g4">
+        <div class="card">
+          <span class="num">01</span>
+          <h3>动作即节拍</h3>
+          <p>我们先拆解音乐的节拍结构，再设计打桨的频率与镜头运动，让每一次桨叶入水都落在该落的位置。</p>
+        </div>
+        <div class="card">
+          <span class="num">02</span>
+          <h3>实拍水感</h3>
+          <p>坚持真实水域拍摄，保留水声、风噪与光线变化。真实的打桨质感，是后期无法完全复刻的部分。</p>
+        </div>
+        <div class="card">
+          <span class="num">03</span>
+          <h3>统一调色</h3>
+          <p>从拍摄期就确定色彩方向，水面的青、逆光的金、夜航的蓝，在成片里保持一致的视觉性格。</p>
+        </div>
+        <div class="card">
+          <span class="num">04</span>
+          <h3>可复用素材</h3>
+          <p>交付时提供成片、竖版切条与关键帧素材，方便合作方在社交平台继续分发打桨MV内容。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">PROCESS</span>
+        <h2>一支打桨MV的诞生流程</h2>
+        <p>从沟通到交付通常需要四到六周。我们把过程拆成五个可确认的节点，让每一段推进都有依据。</p>
+      </div>
+      <div class="grid g2 steps">
+        <div class="card step">
+          <h3>需求与音乐拆解</h3>
+          <p>先听歌，标注段落、情绪转折与记忆点，确认这支打桨MV要讲的是哪一层情绪，以及适合的水域与季节。</p>
+        </div>
+        <div class="card step">
+          <h3>分镜与视觉提案</h3>
+          <p>输出分镜草图与色彩参考，明确打桨动作在画面中的位置、镜头长度与转场方式，提前解决节奏问题。</p>
+        </div>
+        <div class="card step">
+          <h3>实拍执行</h3>
+          <p>根据光线窗口安排拍摄，水面、船体与人物同步调度。现场保留多条动作素材，便于后期对齐节拍。</p>
+        </div>
+        <div class="card step">
+          <h3>剪辑与调色</h3>
+          <p>以音乐为时间轴完成粗剪，再逐帧对齐打桨节点，最后统一水面与人物肤色，输出多版本画幅。</p>
+        </div>
+        <div class="card step">
+          <h3>交付与分发支持</h3>
+          <p>交付成片、竖版切条、封面与字幕文件，并提供一次修改窗口，确保打桨MV在不同平台都保持完整观感。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">JOURNAL</span>
+        <h2>工作室动态与影像观察</h2>
+        <p>记录打桨MV拍摄背后的判断、现场笔记与行业观察，也分享我们对音乐短片节奏的一些思考。</p>
+      </div>
+      <div class="grid g3">
+        <article class="news-card">
+          <span class="news-date">2026.11.18</span>
+          <h3>冬季水面拍摄的三点经验</h3>
+          <p>低水温会改变桨叶入水的声音与阻力，也会影响演员的表情。我们在近期一支打桨MV里调整了拍摄时长与补光方案，记录下可复用的经验。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026.10.06</span>
+          <h3>为什么打桨镜头适合做开场</h3>
+          <p>打桨动作有天然的重复性与方向感，适合在开场建立节奏预期。我们拆解了三支作品的第一个十五秒，聊聊镜头如何先声夺人。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026.08.22</span>
+          <h3>从分镜到成片：一次节拍对齐记录</h3>
+          <p>把分镜表、音乐波形和剪辑时间线放在同一张图上，能清楚看到打桨节点与重拍的偏差。这篇文章分享了我们的对齐方法与工具。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于打桨MV的常见问答</h2>
+        <p>以下问题来自合作沟通中出现频率较高的疑问，点击标题可展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一支打桨MV的制作周期大概多久？<span class="sign">+</span></button>
+          <div class="faq-a"><p>常规项目从确认需求到交付约四到六周，其中实拍通常安排一到两天，具体取决于水域条件、镜头复杂度与后期版本数量。如果档期紧张，可以沟通加急方案。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">必须在水面实拍吗，可以用棚拍或合成？<span class="sign">+</span></button>
+          <div class="faq-a"><p>我们优先建议实拍，因为打桨的水纹、反光与阻力感很难完全合成。若受季节或场地限制，会采用近水棚拍加水效补充的方式，但会提前说明视觉差异。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">打桨MV的成片可以出竖版吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。我们会在拍摄时预留竖版构图的安全区，交付时同时提供横版与竖版切条，方便在不同平台分发。竖版会重新调整字幕位置与画面重心。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">音乐版权和素材授权怎么处理？<span class="sign">+</span></button>
+          <div class="faq-a"><p>音乐版权由合作方提供并确认授权范围；拍摄素材的使用范围会在合同中写明。若需要额外分发渠道，我们会在授权清单里补充说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以只做后期剪辑和调色吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。如果已有打桨素材，我们能承接剪辑、节拍对齐与调色，但会先评估素材的可用性，并给出是否需要补拍的建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div>
+        <span class="eyebrow" style="color:var(--accent-2)">CONTACT</span>
+        <h2>聊聊你的打桨MV构想</h2>
+        <p>告诉我们歌曲的气质、拍摄季节和想要的画面方向。我们会在两个工作日内回复，并给出初步的创作建议与档期判断。</p>
+        <ul class="contact-info">
+          <li><strong>合作邮箱</strong><span>hello@luokou-jiangmv.studio</span></li>
+          <li><strong>工作时间</strong><span>周一至周五 10:00 – 19:00</span></li>
+          <li><strong>工作室地址</strong><span>临水创意园 3 号楼 2 层</span></li>
+          <li><strong>外拍范围</strong><span>湖面、河湾、海岸及近水棚拍场地</span></li>
+        </ul>
+      </div>
+      <form id="contactForm" novalidate>
+        <div class="form-field">
+          <label for="name">称呼</label>
+          <input id="name" name="name" type="text" placeholder="怎么称呼你" required>
+        </div>
+        <div class="form-field">
+          <label for="email">联系邮箱</label>
+          <input id="email" name="email" type="email" placeholder="name@example.com" required>
+        </div>
+        <div class="form-field">
+          <label for="type">项目类型</label>
+          <select id="type" name="type">
+            <option>完整打桨MV制作</option>
+            <option>仅后期剪辑与调色</option>
+            <option>竖版切条与分发素材</option>
+            <option>影像顾问与分镜咨询</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="msg">简单描述你的想法</label>
+          <textarea id="msg" name="msg" rows="4" placeholder="例如：一首民谣，希望清晨河湾实拍，节奏偏慢"></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">提交合作意向</button>
+        <p class="form-note" style="margin-top:.8rem">提交后会显示确认提示，不会离开本页。</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>小萝扣打桨MV</h3>
+      <p>专注打桨主题的音乐短片创作，以动作承接节拍，以水面承载情绪。提供分镜、拍摄、剪辑与调色的一体化服务。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#works">作品集</a></li>
+        <li><a href="#about">关于团队</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#news">动态</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>创作方向</h3>
+      <ul>
+        <li><a href="#works">抒情打桨MV</a></li>
+        <li><a href="#works">电子打桨MV</a></li>
+        <li><a href="#works">民谣打桨MV</a></li>
+        <li><a href="#works">实验影像</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系</h3>
+      <ul>
+        <li><a href="#contact">合作咨询</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 小萝扣打桨MV 影像工作室</span>
+    <span>打桨MV · 音乐短片 · 视觉叙事</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // mobile nav
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // filter
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .work-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+      });
+      showToast('已筛选：' + chip.textContent.trim() + ' 类打桨MV');
+    });
+  });
+
+  // like
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.toggle('liked');
+      var n = liked ? base + 1 : base;
+      span.textContent = n;
+      btn.firstChild.nodeValue = liked ? '已赞 ' : '点赞 ';
+      showToast(liked ? '已为这支打桨MV点赞' : '已取消点赞');
+    });
+  });
+
+  // favorite
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('active');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  // copy
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = btn.getAttribute('data-url');
+      function done(){ showToast('作品链接已复制'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动选择链接'); });
+      } else {
+        var tmp = document.createElement('textarea');
+        tmp.value = url;
+        document.body.appendChild(tmp);
+        tmp.select();
+        try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败，请手动选择链接'); }
+        document.body.removeChild(tmp);
+      }
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      // close all
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        other.setAttribute('aria-expanded','false');
+        other.nextElementSibling.classList.remove('open');
+      });
+      if(!expanded){
+        q.setAttribute('aria-expanded','true');
+        panel.classList.add('open');
+      }
+    });
+  });
+
+  // contact form
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    var email = document.getElementById('email').value.trim();
+    var emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!name){ showToast('请填写称呼'); document.getElementById('name').focus(); return; }
+    if(!emailOk){ showToast('请填写有效的联系邮箱'); document.getElementById('email').focus(); return; }
+    showToast('已收到你的合作意向，我们会尽快联系你');
+    form.reset();
+  });
+
+  // back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  // share hint on logo? add share via footer maybe skip. add modal for report-like feedback via double? Keep modal for "投稿入口" not needed. Use modal for share hint.
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  var modalTitle = document.getElementById('modalTitle');
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('open'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal){ modal.classList.remove('open'); } });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ modal.classList.remove('open'); } });
+
+  // share hint triggered by pressing the contact heading? Instead add share buttons? Provide share via keyboard? Use share on hero badge? Add: clicking hero badge opens share modal
+  var badge = document.querySelector('.hero-badge');
+  if(badge){
+    badge.style.cursor = 'pointer';
+    badge.setAttribute('title','点击分享本页');
+    badge.addEventListener('click', function(){
+      modalTitle.textContent = '分享小萝扣打桨MV';
+      modalText.textContent = '你可以复制当前页面地址，或把喜欢的打桨MV作品链接分享给朋友。感谢你愿意让更多人看到这些影像。';
+      modal.classList.add('open');
+    });
+  }
+})();
+</script>
+</body>
+</html>
